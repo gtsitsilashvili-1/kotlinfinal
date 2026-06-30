@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ჩემი ჩანაწერები</string>
+
+    <string name="add_note">ახალი ჩანაწერი</string>
+    <string name="title_hint">სათაური</string>
+    <string name="content_hint">ტექსტი</string>
+    <string name="save">შენახვა</string>
+    <string name="delete">წაშლა</string>
+    <string name="speak">წაკითხვა</string>
+    <string name="empty_list">ჩანაწერები ჯერ არ გაქვს.\nდააჭირე + ღილაკს ახლის დასამატებლად.</string>
+
+    <string name="menu_delete_all">ყველას წაშლა</string>
+    <string name="menu_about">აპლიკაციის შესახებ</string>
+
+    <string name="about_title">აპლიკაციის შესახებ</string>
+    <string name="about_message">ჩემი ჩანაწერები — მარტივი აპლიკაცია ჩანაწერების შესანახად.\n\nშექმნილია ფინალური გამოცდისთვის.\nტექნოლოგიები: Kotlin, MVVM, Room ბაზა, Text-to-Speech.</string>
+    <string name="ok">კარგი</string>
+
+    <string name="empty_fields_error">გთხოვ შეავსო სათაური და ტექსტი</string>
+    <string name="note_saved">ჩანაწერი დაემატა</string>
+</resources>
